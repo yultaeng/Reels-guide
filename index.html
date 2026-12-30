@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>강아지 숏폼 릴스 1,392만 뷰 공식을 드립니다 | 율탱 케이스북</title>
-<meta name="description" content="인스타 @puppy_yulmu 90일 실측 데이터, 캡컷 AI 템플릿 워크플로우, 캐릭터 브랜딩 4단계를 담은 강아지 숏폼 전자책. 크몽 #933618.">
+<title>90일 만에 팔로워 +7,761명 | 강아지 숏폼의 공식</title>
+<meta name="description" content="인스타 @puppy_yulmu 실제 기록 90일. 팔로워 +7,761명 · 조회수 1,392만 뷰 · 1편 최대 482만 뷰. 강아지 숏폼이 터진 이유를 쉽게 풀어 담은 전자책.">
 <meta name="theme-color" content="#FAF8F4">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="율탱 숏폼 케이스북">
-<meta property="og:title" content="강아지 숏폼 릴스 1,392만 뷰 공식을 드립니다">
-<meta property="og:description" content="90일 실측 데이터 · 캡컷 AI 템플릿 워크플로우 · 캐릭터 브랜딩 4단계. 오늘 한 편을 만드는 공식을 담은 실전 케이스북.">
+<meta property="og:site_name" content="율탱 숏폼의 공식">
+<meta property="og:title" content="90일 만에 팔로워 +7,761명 — 강아지 숏폼의 공식">
+<meta property="og:description" content="인스타 @puppy_yulmu 실제 기록. 90일 총 조회수 1,392만 뷰 · 1편 최대 482만 뷰 · 공유 8.7만 번.">
 <meta property="og:url" content="https://yultaeng.github.io/Reels-guide/">
 <meta property="og:image" content="https://yultaeng.github.io/Reels-guide/images/og-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -34,14 +34,12 @@
   --sand-dark:#D9D0C4;
   --cream:#F4EFE8;
   --muted:#8A7E74;
-  --radius:20px;
-  --shadow-sm:0 1px 2px rgba(47,43,40,.04), 0 6px 18px rgba(47,43,40,.05);
-  --shadow-md:0 16px 44px rgba(47,43,40,.12);
-  --maxw:1120px;
+  --radius:28px;
+  --shadow-card:0 1px 2px rgba(47,43,40,.04), 0 14px 36px rgba(47,43,40,.07);
   --serif:"Gowun Batang","Noto Serif KR",Georgia,serif;
 }
 *,*::before,*::after{box-sizing:border-box;}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%;}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%;}
 body{
   margin:0;
   background:var(--ivory);
@@ -52,974 +50,602 @@ body{
   letter-spacing:-0.01em;
   -webkit-font-smoothing:antialiased;
   word-break:keep-all;
+  -webkit-tap-highlight-color:transparent;
 }
 img{max-width:100%;display:block;}
 a{color:inherit;text-decoration:none;}
 button{font-family:inherit;}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
-.serif{font-family:var(--serif);}
+em{font-style:normal;}
 
-/* ---------- Nav ---------- */
-.nav{
+/* ---------- Sticky header ---------- */
+.topbar{
   position:sticky;top:0;z-index:50;
-  background:rgba(250,248,244,.9);
+  background:rgba(250,248,244,.92);
   -webkit-backdrop-filter:blur(14px);
   backdrop-filter:blur(14px);
   border-bottom:1px solid var(--sand);
 }
-.nav-inner{height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px;}
-.brand{display:flex;align-items:center;gap:10px;min-width:0;}
-.brand-mark{
-  width:32px;height:32px;border-radius:50%;overflow:hidden;background:#f9dcc7;
-  border:1.5px solid var(--sand-dark);display:block;flex:none;
+.topbar-in{
+  max-width:760px;margin:0 auto;height:56px;padding:0 16px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
 }
-.brand-mark img{width:100%;height:100%;object-fit:cover;display:block;}
-.brand-name{font-size:18px;font-weight:800;letter-spacing:-0.03em;line-height:1;}
-.brand-sub{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:-0.01em;margin-left:2px;display:inline-flex;align-items:center;gap:7px;}
-.brand-sub::before{content:"·";color:var(--sand-dark);font-weight:800;line-height:1;}
-.nav-links{display:flex;align-items:center;gap:28px;}
-.nav-links a{font-size:14px;font-weight:600;color:var(--cocoa);transition:color .18s ease;}
-.nav-links a:hover{color:var(--ink);}
-.nav-cta{
-  flex:none;background:var(--coral);color:#fff;font-size:13.5px;font-weight:700;
+.brand{display:flex;align-items:center;gap:9px;min-width:0;}
+.brand-mark{
+  width:34px;height:34px;border-radius:50%;overflow:hidden;flex:none;
+  border:1.5px solid #EBD7C8;background:#F9DCC7;
+}
+.brand-mark img{width:100%;height:100%;object-fit:cover;}
+.brand-name{font-size:19px;font-weight:900;letter-spacing:-0.04em;line-height:1;}
+.top-cta{
+  flex:none;background:var(--coral);color:#fff;font-size:13.5px;font-weight:800;
   padding:9px 16px;border-radius:999px;letter-spacing:-0.01em;white-space:nowrap;
+  box-shadow:0 6px 16px rgba(224,90,71,.24);
   transition:background .18s ease,transform .18s ease;
 }
-.nav-cta:hover{background:var(--coral-dark);transform:translateY(-1px);}
+.top-cta:hover{background:var(--coral-dark);transform:translateY(-1px);}
+
+/* ---------- Page + cards ---------- */
+.page{max-width:760px;margin:0 auto;padding:10px 10px 0;}
+.card{
+  position:relative;
+  background:var(--white);
+  border:1px solid #F0EAE2;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow-card);
+  padding:34px 22px 36px;
+  margin-bottom:18px;
+  overflow:hidden;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:12.5px;font-weight:800;letter-spacing:-0.01em;line-height:1.4;
+  color:var(--coral-dark);background:var(--coral-soft);
+  padding:7px 13px;border-radius:999px;
+}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--coral);flex:none;}
+.h2{
+  margin:14px 0 0;
+  font-size:clamp(27px,7.4vw,44px);
+  font-weight:900;line-height:1.22;letter-spacing:-0.045em;
+  color:var(--ink);
+}
+.h2 em{color:var(--coral);}
+.section-pad{padding-top:34px;padding-bottom:36px;}
 
 /* ---------- Buttons ---------- */
 .btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:6px;
-  font-weight:700;border-radius:14px;letter-spacing:-0.01em;text-align:center;
-  transition:transform .18s ease,background .18s ease,border-color .18s ease,box-shadow .18s ease,color .18s ease;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;min-height:58px;padding:15px 22px;
+  border-radius:16px;background:var(--coral);color:#fff;
+  font-size:18px;font-weight:800;letter-spacing:-0.02em;text-align:center;
+  box-shadow:0 12px 26px rgba(224,90,71,.28);
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
 }
-.btn-primary{
-  background:var(--coral);color:#fff;padding:16px 28px;font-size:16.5px;
-  box-shadow:0 10px 24px rgba(224,90,71,.26);
-}
-.btn-primary:hover{background:var(--coral-dark);transform:translateY(-2px);box-shadow:0 14px 28px rgba(224,90,71,.3);}
-.btn-ghost{
-  background:var(--white);color:var(--ink);padding:16px 22px;font-size:15.5px;font-weight:600;
-  border:1px solid var(--sand-dark);
-}
-.btn-ghost:hover{border-color:var(--cocoa);transform:translateY(-2px);}
+.btn:hover{background:var(--coral-dark);transform:translateY(-2px);box-shadow:0 16px 30px rgba(224,90,71,.32);}
+.btn .arrow{font-weight:700;}
 
-/* ---------- Hero ---------- */
-.hero{position:relative;overflow:hidden;padding:68px 0 76px;}
-.hero::before{
-  content:"";position:absolute;right:-160px;top:-170px;width:520px;height:520px;border-radius:50%;
-  border:1px solid var(--sand);pointer-events:none;
+/* ---------- Card 1 : Hook hero ---------- */
+.hero{
+  display:flex;flex-direction:column;justify-content:center;
+  padding-top:34px;padding-bottom:36px;
+  background:linear-gradient(180deg,#FFFFFF 0%,#FFFDFB 100%);
 }
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;}
-.eyebrow-pill{
-  display:inline-flex;align-items:center;gap:8px;
-  background:var(--coral-soft);color:var(--coral-dark);
-  font-size:12.5px;font-weight:700;letter-spacing:-0.01em;
-  padding:7px 14px;border-radius:999px;line-height:1.4;
+@media (max-width:759px){
+  .hero{min-height:max(680px,calc(100vh - 72px));min-height:max(680px,calc(100svh - 72px));}
 }
-.eyebrow-pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--coral);flex:none;}
+.hero .eyebrow{align-self:flex-start;}
 .hero h1{
-  margin:22px 0 18px;
-  font-size:clamp(33px,4.7vw,56px);
-  line-height:1.17;
-  font-weight:800;
-  letter-spacing:-0.045em;
+  margin:18px 0 0;
+  font-size:clamp(34px,10.2vw,66px);
+  font-weight:900;line-height:1.07;letter-spacing:-0.05em;
   color:var(--ink);
+  text-wrap:balance;
 }
-.hero h1 .accent{color:var(--coral);}
-.hero-sub{
-  margin:0;max-width:530px;color:var(--ink-soft);
-  font-size:17px;line-height:1.72;letter-spacing:-0.015em;
+.hero h1 .hl{color:var(--coral);}
+.hero .lede{
+  margin:16px 0 0;
+  font-family:var(--serif);
+  font-size:clamp(16px,4.4vw,20px);
+  line-height:1.6;color:var(--ink-soft);letter-spacing:-0.01em;
 }
-.hero-sub strong{color:var(--ink);font-weight:700;}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;}
-.hero-meta{
-  margin:18px 0 0;font-size:13.5px;color:var(--muted);font-weight:500;
-  display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;
+.hero .lede strong{color:var(--ink);font-weight:700;background:linear-gradient(transparent 62%, #FBD9D1 62%);}
+.hero-cover{
+  margin:24px 0 0;border-radius:18px;overflow:hidden;
+  border:1px solid var(--sand);
+  box-shadow:0 18px 44px rgba(47,43,40,.16);
+  background:var(--cream);
 }
-.hero-meta span{display:inline-flex;align-items:center;gap:14px;}
-.hero-meta span + span::before{content:"";width:3px;height:3px;border-radius:50%;background:var(--sand-dark);}
-.hero-visual{position:relative;}
-.cover-frame{
-  position:relative;background:var(--white);border:1px solid var(--sand);
-  border-radius:24px;padding:10px;box-shadow:var(--shadow-md);
-}
-.cover-frame::before{
-  content:"";position:absolute;inset:16px -14px -16px 14px;background:#EFE7DC;
-  border-radius:24px;z-index:-1;transform:rotate(1.6deg);
-}
-.cover-frame img{border-radius:16px;width:100%;height:auto;}
-.cover-note{
-  margin:14px 2px 0;font-size:12px;color:var(--muted);letter-spacing:-0.01em;line-height:1.5;
-}
+.hero-cover img{width:100%;height:auto;aspect-ratio:1160/868;object-fit:cover;}
+.hero .btn{margin-top:22px;}
 
-/* ---------- Sections ---------- */
-.section{padding:96px 0;}
-.section-white{background:var(--white);border-top:1px solid var(--sand);border-bottom:1px solid var(--sand);}
-.sec-head{max-width:680px;}
-.eyebrow{
-  display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;
-  color:var(--coral);line-height:1.4;
+/* ---------- Card 2 : Dark proof numbers ---------- */
+.dark{
+  background:var(--ink);color:var(--ivory);border-color:var(--ink);
+  padding:36px 22px 30px;
+  box-shadow:0 20px 46px rgba(47,43,40,.24);
 }
-.sec-head h2{
-  margin:12px 0 0;font-size:clamp(27px,3.4vw,38px);line-height:1.25;
-  font-weight:800;letter-spacing:-0.035em;
-}
-.sec-desc{margin:14px 0 0;color:var(--cocoa);font-size:15.5px;line-height:1.7;letter-spacing:-0.015em;}
-
-/* ---------- KPI ---------- */
-.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;}
-.kpi{
-  background:var(--ivory);border:1px solid var(--sand);border-radius:18px;
-  padding:24px 22px 22px;transition:transform .2s ease,box-shadow .2s ease;
-}
-.kpi:hover{transform:translateY(-3px);box-shadow:var(--shadow-sm);}
-.kpi-label{font-size:13px;font-weight:700;color:var(--cocoa);letter-spacing:-0.01em;}
-.kpi-value{
-  font-family:var(--serif);font-weight:700;font-size:clamp(31px,3.1vw,40px);
-  line-height:1.15;letter-spacing:-0.025em;color:var(--ink);margin:12px 0 8px;
-}
-.kpi-sub{font-size:12.5px;color:var(--muted);line-height:1.55;letter-spacing:-0.01em;}
-.kpi-note{
-  margin-top:18px;padding:14px 18px;background:var(--ivory);
-  border:1px solid var(--sand);border-radius:12px;
-  font-size:13px;color:var(--cocoa);line-height:1.7;letter-spacing:-0.01em;
-}
-.kpi-note b{color:var(--ink);font-weight:700;}
-
-/* ---------- Reels ---------- */
-.top3-band{
-  margin-top:38px;background:var(--ink);color:#fff;border-radius:20px;
-  padding:28px 34px;display:flex;align-items:center;justify-content:space-between;
-  gap:24px;flex-wrap:wrap;
-}
-.band-label{display:block;font-size:12.5px;font-weight:600;color:#BFB4A9;letter-spacing:.02em;}
-.band-num{
-  font-family:var(--serif);font-weight:700;font-size:clamp(34px,4.2vw,48px);
-  line-height:1.2;letter-spacing:-0.02em;display:block;margin-top:2px;
-}
-.band-num span{font-family:"Pretendard Variable",Pretendard,sans-serif;font-size:.42em;font-weight:700;margin-left:4px;color:#D9CFC4;letter-spacing:0;}
-.band-stats{display:flex;gap:34px;}
-.band-stats div{display:flex;flex-direction:column;gap:2px;}
-.band-stats b{font-family:var(--serif);font-size:26px;font-weight:700;color:#F3A093;line-height:1.2;letter-spacing:-0.01em;}
-.band-stats span{font-size:12px;color:#BFB4A9;line-height:1.4;}
-
-.top3-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px;}
-.t3{
-  background:var(--white);border:1px solid var(--sand);border-radius:18px;
-  padding:24px 24px 22px;display:flex;flex-direction:column;
-}
-.t3-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;}
-.rank{
-  display:inline-flex;align-items:center;justify-content:center;
-  font-size:12px;font-weight:800;letter-spacing:.01em;line-height:1;
-  padding:6px 10px;border-radius:999px;background:var(--coral);color:#fff;white-space:nowrap;
-}
-.rank-mute{background:rgba(47,43,40,.82);}
-.t3-total{font-size:12.5px;color:var(--muted);font-weight:600;}
-.t3-big{font-family:var(--serif);font-size:31px;font-weight:700;line-height:1.15;letter-spacing:-0.02em;color:var(--ink);}
-.t3-big small{font-family:"Pretendard Variable",Pretendard,sans-serif;font-size:14px;font-weight:600;color:var(--cocoa);margin-left:4px;letter-spacing:-0.01em;}
-.t3-sub{margin:8px 0 0;font-size:12.5px;color:var(--muted);font-weight:500;}
-.t3-facts{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--sand);display:flex;flex-direction:column;gap:7px;}
-.t3-facts li{position:relative;padding-left:14px;font-size:13.5px;color:var(--ink-soft);line-height:1.55;letter-spacing:-0.015em;}
-.t3-facts li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:var(--coral);}
-.t3-facts b{font-weight:700;color:var(--ink);}
-.t3-link{
-  margin-top:16px;font-size:13px;font-weight:700;color:var(--coral-dark);
-  display:inline-flex;align-items:center;gap:4px;
-}
-.t3-link:hover{text-decoration:underline;}
-
-.reel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px;}
-.reel{
-  display:block;background:var(--white);border:1px solid var(--sand);border-radius:16px;
-  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
-}
-.reel:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm);border-color:var(--sand-dark);}
-.reel-thumb{position:relative;aspect-ratio:220/304;overflow:hidden;background:var(--cream);}
-.reel-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
-.reel:hover .reel-thumb img{transform:scale(1.045);}
-.reel-thumb .rank{position:absolute;top:10px;left:10px;box-shadow:0 2px 8px rgba(47,43,40,.18);}
-.reel-body{padding:12px 14px 13px;display:flex;align-items:baseline;justify-content:space-between;gap:8px;}
-.reel-views{font-size:16px;font-weight:800;letter-spacing:-0.03em;line-height:1.3;}
-.reel-views small{display:block;font-size:11.5px;font-weight:500;color:var(--muted);letter-spacing:-0.01em;margin-top:2px;}
-.reel-arrow{font-size:13px;color:var(--coral);font-weight:700;flex:none;transition:transform .2s ease;}
-.reel:hover .reel-arrow{transform:translate(2px,-2px);}
-.reel-note{margin:16px 0 0;font-size:12px;color:var(--muted);line-height:1.6;}
-
-/* ---------- Inside book ---------- */
-.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px;}
-.feature{
-  background:var(--ivory);border:1px solid var(--sand);border-radius:18px;
-  padding:26px 26px 24px;display:flex;gap:16px;
-}
-.feature-no{
-  flex:none;width:38px;height:38px;border-radius:11px;background:var(--coral-soft);
-  color:var(--coral-dark);font-family:var(--serif);font-weight:700;font-size:16px;
-  display:grid;place-items:center;line-height:1;
-}
-.feature h3{margin:2px 0 8px;font-size:17.5px;font-weight:800;letter-spacing:-0.025em;line-height:1.4;}
-.feature p{margin:0;font-size:14px;color:var(--cocoa);line-height:1.72;letter-spacing:-0.015em;}
-.feature p b{color:var(--ink);font-weight:700;}
-
-.preview-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-top:52px;}
-.preview-head h3{margin:0;font-size:20px;font-weight:800;letter-spacing:-0.03em;}
-.preview-hint{font-size:12.5px;color:var(--muted);font-weight:500;white-space:nowrap;}
-.preview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px;}
-.preview-card{
-  background:var(--ivory);border:1px solid var(--sand);border-radius:18px;
-  padding:10px 10px 0;overflow:hidden;box-shadow:var(--shadow-sm);
-  transition:transform .24s ease,box-shadow .24s ease;
-}
-.preview-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);}
-.preview-img{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:11px;background:var(--cream);}
-.preview-img img{width:100%;height:100%;object-fit:cover;object-position:top center;}
-.preview-img::after{
-  content:"";position:absolute;left:0;right:0;bottom:0;height:64px;
-  background:linear-gradient(to bottom,rgba(250,248,244,0),rgba(250,248,244,.98));
+.dark::before{
+  content:"";position:absolute;right:-120px;top:-130px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,90,71,.28) 0%,rgba(224,90,71,0) 68%);
   pointer-events:none;
 }
-.preview-cap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 8px 15px;}
-.preview-cap strong{font-size:13.5px;font-weight:700;letter-spacing:-0.02em;}
-.preview-cap span{font-size:12px;color:var(--muted);font-weight:600;font-family:var(--serif);}
-.preview-cta{text-align:center;margin-top:30px;}
-.link-btn{
-  display:inline-flex;align-items:center;gap:6px;font-size:14.5px;font-weight:700;
-  color:var(--ink);border:1px solid var(--sand-dark);background:var(--white);
-  padding:13px 22px;border-radius:999px;transition:border-color .18s ease,transform .18s ease;
+.dark .eyebrow{background:rgba(224,90,71,.18);color:#FF9C8B;position:relative;}
+.dark .eyebrow::before{background:#FF7A66;}
+.stats{position:relative;margin-top:10px;}
+.stat{padding:26px 0;border-top:1px solid rgba(250,248,244,.13);}
+.stat:first-child{border-top:0;padding-top:14px;}
+.stat-num{
+  margin:0;
+  font-size:clamp(56px,16.2vw,92px);
+  font-weight:900;line-height:1;letter-spacing:-0.055em;
+  color:var(--ivory);
+  white-space:nowrap;
 }
-.link-btn:hover{border-color:var(--cocoa);transform:translateY(-2px);}
-.link-btn span{color:var(--coral);}
+.stat-num .u{color:var(--coral);font-size:.78em;letter-spacing:-0.04em;margin-left:2px;}
+.stat-num .u-space{font-size:.34em;margin:0 1px;color:var(--coral);}
+.stat-label{margin-top:8px;font-size:17px;font-weight:800;line-height:1.4;letter-spacing:-0.02em;color:var(--ivory);}
+.stat-sub{display:block;margin-top:3px;font-size:13px;font-weight:500;line-height:1.45;color:rgba(250,248,244,.64);}
+.dark-note{
+  position:relative;margin:6px 0 0;padding-top:16px;
+  border-top:1px solid rgba(250,248,244,.13);
+  font-size:11.5px;line-height:1.65;color:rgba(250,248,244,.55);letter-spacing:-0.005em;
+}
 
-/* ---------- Pricing ---------- */
-.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;align-items:stretch;}
+/* ---------- Card 3 : TOP 3 reels ---------- */
+.reels{padding-top:36px;padding-bottom:38px;}
+.reel-feature{
+  position:relative;display:grid;grid-template-columns:42% 1fr;
+  margin-top:22px;border-radius:18px;overflow:hidden;
+  background:var(--cream);border:1px solid var(--sand);
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.reel-feature:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(47,43,40,.14);}
+.rf-thumb{position:relative;overflow:hidden;background:#DDD3C7;min-height:100%;}
+.rf-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.rf-body{padding:16px 14px 14px;display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0;}
+.rf-kicker{font-size:12px;font-weight:800;color:var(--coral-dark);letter-spacing:-0.01em;}
+.rf-views{
+  font-size:clamp(30px,8.6vw,46px);font-weight:900;line-height:1.08;letter-spacing:-0.05em;color:var(--ink);
+  white-space:nowrap;
+}
+.rf-sub{font-size:12px;font-weight:600;line-height:1.45;color:var(--cocoa);}
+.rf-cta{margin-top:8px;font-size:12.5px;font-weight:800;color:var(--coral);}
+.reel-duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+.reel-card{
+  position:relative;display:block;border-radius:18px;overflow:hidden;
+  aspect-ratio:440/604;background:#DDD3C7;
+  box-shadow:0 10px 26px rgba(47,43,40,.14);
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.reel-card:hover,.reel-feature:hover{box-shadow:0 16px 34px rgba(47,43,40,.2);}
+.reel-card:hover{transform:translateY(-3px);}
+.reel-card img{width:100%;height:100%;object-fit:cover;}
+.reel-card .grad{
+  position:absolute;left:0;right:0;bottom:0;height:55%;pointer-events:none;
+  background:linear-gradient(to top,rgba(18,15,13,.9) 0%,rgba(18,15,13,.42) 52%,rgba(18,15,13,0) 100%);
+}
+.reel-card .views{
+  position:absolute;left:0;right:0;bottom:11px;text-align:center;
+  color:#fff;font-size:clamp(23px,6.4vw,34px);font-weight:900;line-height:1;letter-spacing:-0.04em;
+  text-shadow:0 2px 10px rgba(0,0,0,.35);white-space:nowrap;
+}
+.rank{
+  position:absolute;top:9px;left:9px;z-index:2;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--coral);color:#fff;font-size:12px;font-weight:800;line-height:1.3;letter-spacing:0;
+  padding:4px 9px;border-radius:999px;box-shadow:0 4px 10px rgba(47,43,40,.22);
+}
+.rank-mute{background:var(--ink);}
+.play{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:1;
+  width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.92);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 18px rgba(0,0,0,.22);
+}
+.play::before{
+  content:"";width:0;height:0;margin-left:3px;
+  border-style:solid;border-width:7px 0 7px 12px;
+  border-color:transparent transparent transparent var(--coral);
+}
+.reel-notes{margin:18px 0 0;font-size:12px;line-height:1.65;color:var(--muted);}
+.reel-notes span{display:block;}
+
+/* ---------- Card 4 : What you get ---------- */
+.peek-card{background:var(--coral-soft);border-color:#F5DAD3;padding-top:36px;padding-bottom:40px;}
+.peek-card .eyebrow{background:rgba(255,255,255,.72);}
+.peek{
+  display:grid;grid-auto-flow:column;grid-auto-columns:74%;
+  gap:10px;margin:22px -22px 0;padding:0 22px 6px;
+  overflow-x:auto;scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+}
+.peek::-webkit-scrollbar{display:none;}
+.peek-item{
+  position:relative;scroll-snap-align:start;
+  border-radius:16px;overflow:hidden;background:#fff;
+  border:1px solid rgba(47,43,40,.1);
+  box-shadow:0 12px 28px rgba(47,43,40,.14);
+}
+.peek-item img{width:100%;height:auto;aspect-ratio:760/950;object-fit:cover;}
+.peek-item::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:36%;pointer-events:none;
+  background:linear-gradient(to bottom,rgba(251,234,230,0) 0%,rgba(251,234,230,.9) 78%,var(--coral-soft) 100%);
+}
+.peek-hint{margin:10px 0 0;font-size:11.5px;font-weight:600;color:var(--coral-dark);opacity:.8;}
+.bullets{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:13px;}
+.bullets li{
+  position:relative;padding-left:34px;
+  font-size:16px;font-weight:600;line-height:1.5;letter-spacing:-0.02em;color:var(--ink);
+}
+.bullets li b{font-weight:800;background:linear-gradient(transparent 62%, #FBD9D1 62%);}
+.bullets li::before{
+  content:"✓";position:absolute;left:0;top:1px;
+  width:24px;height:24px;border-radius:50%;
+  background:var(--coral);color:#fff;font-size:13px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 10px rgba(224,90,71,.28);
+}
+
+/* ---------- Card 5 : Pricing + FAQ + final CTA ---------- */
+.pricing{padding-top:36px;padding-bottom:40px;}
+.plans{display:grid;gap:12px;margin-top:26px;}
 .plan{
-  position:relative;background:var(--white);border:1px solid var(--sand);border-radius:22px;
-  padding:30px 28px 28px;display:flex;flex-direction:column;
+  position:relative;display:block;
+  background:var(--white);border:1.5px solid var(--sand);border-radius:20px;
+  padding:19px 18px 18px;
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
 }
+.plan:hover{transform:translateY(-2px);border-color:var(--coral);box-shadow:0 12px 26px rgba(47,43,40,.1);}
+.plan-head{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.plan-name{font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--cocoa);}
+.plan-go{font-size:12px;font-weight:700;color:var(--coral-dark);white-space:nowrap;}
+.plan-price{margin-top:2px;font-size:30px;font-weight:900;line-height:1.15;letter-spacing:-0.045em;color:var(--ink);}
+.plan-price small{font-size:15px;font-weight:800;letter-spacing:-0.01em;margin-left:1px;}
+.plan-desc{margin:2px 0 0;font-size:13.5px;font-weight:500;line-height:1.45;color:var(--muted);}
 .plan.featured{
-  background:var(--ink);border-color:var(--ink);color:#fff;
-  box-shadow:0 22px 48px rgba(47,43,40,.22);
+  background:var(--ink);border-color:var(--ink);
+  box-shadow:0 18px 38px rgba(47,43,40,.24);
 }
+.plan.featured:hover{border-color:var(--ink);}
+.plan.featured .plan-name{color:#F3B6A8;}
+.plan.featured .plan-go{color:#FF8F7D;}
+.plan.featured .plan-price{color:var(--ivory);}
+.plan.featured .plan-desc{color:rgba(250,248,244,.72);}
 .plan-badge{
-  position:absolute;top:-14px;left:50%;transform:translateX(-50%);
-  background:var(--coral);color:#fff;font-size:12px;font-weight:800;letter-spacing:-0.01em;
-  padding:6px 15px;border-radius:999px;white-space:nowrap;
-  box-shadow:0 6px 14px rgba(224,90,71,.32);
+  position:absolute;top:-12px;right:16px;
+  background:var(--coral);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:-0.01em;
+  padding:5px 11px;border-radius:999px;line-height:1.35;
+  box-shadow:0 6px 14px rgba(224,90,71,.35);
 }
-.plan-name{font-size:12.5px;font-weight:800;letter-spacing:.1em;color:var(--coral-dark);}
-.plan.featured .plan-name{color:#F3A093;}
-.plan-price{
-  font-family:var(--serif);font-size:38px;font-weight:700;line-height:1.2;letter-spacing:-0.02em;
-  margin-top:12px;
-}
-.plan-price small{font-family:"Pretendard Variable",Pretendard,sans-serif;font-size:16px;font-weight:700;margin-left:2px;letter-spacing:-0.01em;}
-.plan-tag{margin-top:10px;font-size:14px;font-weight:700;color:var(--ink);}
-.plan.featured .plan-tag{color:#fff;}
-.plan-desc{margin:5px 0 0;font-size:13px;color:var(--muted);line-height:1.6;}
-.plan.featured .plan-desc{color:#BFB4A9;}
-.plan-list{
-  list-style:none;margin:20px 0 24px;padding:20px 0 0;border-top:1px solid var(--sand);
-  display:flex;flex-direction:column;gap:9px;flex:1;
-}
-.plan.featured .plan-list{border-top-color:rgba(255,255,255,.14);}
-.plan-list li{position:relative;padding-left:20px;font-size:13.5px;line-height:1.55;color:var(--ink-soft);letter-spacing:-0.015em;}
-.plan.featured .plan-list li{color:#ECE4DA;}
-.plan-list li::before{content:"✓";position:absolute;left:0;top:0;font-size:12px;font-weight:800;color:var(--coral);}
-.plan.featured .plan-list li::before{color:#F3A093;}
-.plan-cta{
-  display:flex;align-items:center;justify-content:center;gap:6px;
-  width:100%;padding:14px 18px;border-radius:13px;font-size:14.5px;font-weight:700;
-  border:1.5px solid var(--coral);color:var(--coral-dark);background:var(--white);
-  transition:background .18s ease,color .18s ease,transform .18s ease,border-color .18s ease;
-}
-.plan-cta:hover{background:var(--coral);border-color:var(--coral);color:#fff;transform:translateY(-2px);}
-.plan.featured .plan-cta{background:var(--coral);border-color:var(--coral);color:#fff;}
-.plan.featured .plan-cta:hover{background:var(--coral-dark);border-color:var(--coral-dark);}
-.price-note{margin:24px 0 0;text-align:center;font-size:12.5px;color:var(--muted);line-height:1.7;}
-
-/* ---------- FAQ ---------- */
-.faq-wrap{max-width:820px;margin:36px auto 0;}
-.faq-item{
-  background:var(--white);border:1px solid var(--sand);border-radius:14px;
-  margin-bottom:10px;overflow:hidden;transition:border-color .2s ease;
-}
-.faq-item.open{border-color:var(--sand-dark);}
+.faq{margin-top:30px;border-top:1px solid var(--sand);}
+.faq-item{border-bottom:1px solid var(--sand);}
 .faq-q{
-  width:100%;background:none;border:none;cursor:pointer;text-align:left;
-  padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;
-  font-size:16px;font-weight:700;color:var(--ink);line-height:1.5;letter-spacing:-0.02em;
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:none;border:0;padding:17px 2px;margin:0;cursor:pointer;
+  font-size:15.5px;font-weight:700;line-height:1.45;letter-spacing:-0.02em;color:var(--ink);text-align:left;
 }
-.faq-q:hover{color:var(--coral-dark);}
-.faq-q .q{color:var(--coral);font-family:var(--serif);font-weight:700;margin-right:8px;}
+.faq-q .q{color:var(--coral);font-weight:900;margin-right:6px;}
 .faq-ic{
-  flex:none;width:26px;height:26px;border-radius:50%;background:var(--coral-soft);color:var(--coral-dark);
-  display:grid;place-items:center;font-size:16px;font-weight:600;line-height:1;
-  transition:transform .28s ease,background .2s ease,color .2s ease;
+  flex:none;width:24px;height:24px;border-radius:50%;
+  background:var(--coral-soft);color:var(--coral-dark);
+  display:flex;align-items:center;justify-content:center;
+  font-size:17px;font-weight:600;line-height:1;
+  transition:transform .25s ease,background .2s ease,color .2s ease;
 }
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s ease;}
+.faq-a-in{overflow:hidden;font-size:14px;line-height:1.7;color:var(--ink-soft);letter-spacing:-0.01em;padding:0 2px;}
+.faq-a-in b{color:var(--ink);font-weight:700;}
+.faq-item.open .faq-a{grid-template-rows:1fr;}
+.faq-item.open .faq-a-in{padding-bottom:16px;}
 .faq-item.open .faq-ic{transform:rotate(45deg);background:var(--coral);color:#fff;}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
-.faq-a-inner{padding:0 22px 22px;font-size:14.5px;color:var(--ink-soft);line-height:1.78;letter-spacing:-0.015em;}
-.faq-a-inner b{color:var(--ink);font-weight:700;}
-
-/* ---------- Final CTA ---------- */
-.final-cta{
-  position:relative;overflow:hidden;background:var(--ink);color:#fff;border-radius:24px;
-  padding:60px 40px;text-align:center;
-}
-.final-cta::before{
-  content:"";position:absolute;right:-90px;top:-110px;width:300px;height:300px;border-radius:50%;
-  border:1px solid rgba(255,255,255,.1);pointer-events:none;
-}
-.final-cta .eyebrow{color:#F3A093;}
-.final-cta h2{
-  margin:14px 0 0;font-size:clamp(25px,3.4vw,36px);font-weight:800;
-  letter-spacing:-0.035em;line-height:1.3;
-}
-.final-cta p{margin:12px 0 0;color:#C9BEB3;font-size:14.5px;letter-spacing:-0.01em;}
-.final-cta .btn-primary{margin-top:28px;position:relative;}
+.final{margin-top:30px;}
+.fineprint{margin:10px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted);text-align:center;}
 
 /* ---------- Footer ---------- */
-.footer{padding:38px 0 46px;border-top:1px solid var(--sand);margin-top:96px;}
-.foot-top{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;flex-wrap:wrap;}
-.foot-brand{display:flex;align-items:center;gap:10px;}
-.foot-tag{margin:10px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6;}
-.foot-links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px;font-weight:600;color:var(--cocoa);}
-.foot-links a:hover{color:var(--ink);text-decoration:underline;}
+.footer{max-width:760px;margin:0 auto;padding:30px 16px 24px;}
+.foot-brand{display:inline-flex;align-items:center;gap:9px;}
+.foot-brand .brand-mark{width:32px;height:32px;}
+.foot-brand .brand-name{font-size:17px;}
+.foot-tag{margin:10px 0 0;font-size:12.5px;line-height:1.6;color:var(--muted);}
+.foot-tag a{font-weight:700;color:var(--cocoa);text-decoration:underline;text-underline-offset:2px;}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:13px;font-weight:700;color:var(--ink-soft);}
+.foot-links a:hover{color:var(--coral-dark);}
 .foot-legal{
-  margin:24px 0 0;font-size:11.5px;color:var(--muted);line-height:1.75;letter-spacing:-0.01em;
+  margin:16px 0 0;padding-top:14px;border-top:1px solid var(--sand);
+  font-size:11.5px;line-height:1.7;color:var(--muted);letter-spacing:-0.005em;
 }
 
-/* ---------- Sticky mobile CTA ---------- */
-.mobile-cta{
-  display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;
-  background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
-  border-top:1px solid var(--sand);box-shadow:0 -8px 24px rgba(47,43,40,.08);
-  padding:10px 16px calc(10px + env(safe-area-inset-bottom));
-  align-items:center;justify-content:space-between;gap:12px;
+/* ---------- Mobile sticky bottom bar ---------- */
+.mobile-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(250,248,244,.95);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-top:1px solid var(--sand);
+  box-shadow:0 -8px 24px rgba(47,43,40,.06);
 }
-.mc-price{display:flex;flex-direction:column;line-height:1.3;min-width:0;}
-.mc-price strong{font-size:15px;font-weight:800;letter-spacing:-0.02em;white-space:nowrap;}
-.mc-price span{font-size:11.5px;color:var(--muted);white-space:nowrap;}
-.mc-btn{
-  flex:none;background:var(--coral);color:#fff;font-size:14.5px;font-weight:700;
-  padding:13px 18px;border-radius:12px;white-space:nowrap;letter-spacing:-0.01em;
-  box-shadow:0 6px 14px rgba(224,90,71,.24);
+.mb-text{display:flex;flex-direction:column;min-width:0;line-height:1.25;}
+.mb-text strong{font-size:16.5px;font-weight:900;letter-spacing:-0.03em;color:var(--ink);}
+.mb-text span{font-size:11.5px;font-weight:600;color:var(--muted);margin-top:1px;}
+.mb-btn{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  background:var(--coral);color:#fff;font-size:15.5px;font-weight:800;letter-spacing:-0.02em;
+  padding:13px 20px;border-radius:14px;white-space:nowrap;
+  box-shadow:0 8px 18px rgba(224,90,71,.3);
 }
-.mc-btn:active{background:var(--coral-dark);}
+.mb-btn:active{background:var(--coral-dark);}
 
-/* ---------- Responsive ---------- */
-@media (max-width:980px){
-  .hero-grid{gap:40px;}
-  .brand-sub{display:none;}
-  .nav-links{gap:20px;}
-  .feature-grid{grid-template-columns:1fr;}
-}
-@media (max-width:820px){
-  html{scroll-padding-top:76px;}
-  .nav-links{display:none;}
-  .wrap{padding:0 18px;}
-  .section{padding:64px 0;}
-  .hero{padding:36px 0 48px;}
-  .hero::before{display:none;}
-  .hero-grid{grid-template-columns:1fr;gap:34px;}
-  .hero h1{margin:18px 0 14px;}
-  .hero-sub{font-size:15.5px;line-height:1.7;}
-  .hero-cta{margin-top:24px;}
-  .hero-cta .btn{flex:1 1 auto;padding:15px 18px;font-size:15.5px;}
-  .hero-cta .btn-ghost{flex:0 1 auto;}
-  .hero-visual{margin:0 6px;}
-  .cover-frame{padding:8px;border-radius:20px;}
-  .cover-frame::before{inset:14px -8px -12px 8px;border-radius:20px;}
-  .kpi-grid{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:28px;}
-  .kpi{padding:18px 16px 16px;border-radius:16px;}
-  .kpi-value{margin:8px 0 6px;}
-  .kpi-sub{font-size:11.5px;}
-  .kpi-note{font-size:12px;padding:12px 14px;}
-  .top3-band{padding:22px 20px;border-radius:16px;gap:16px;margin-top:28px;}
-  .band-stats{gap:26px;}
-  .band-stats b{font-size:22px;}
-  .top3-grid{grid-template-columns:1fr;gap:10px;margin-top:10px;}
-  .t3{padding:20px 18px 18px;border-radius:16px;}
-  .t3-big{font-size:27px;}
-  .reel-grid{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px;}
-  .reel{border-radius:14px;}
-  .reel-body{padding:10px 11px 11px;}
-  .reel-views{font-size:14.5px;}
-  .reel-views small{font-size:10.5px;}
-  .reel-thumb .rank{top:8px;left:8px;font-size:11px;padding:5px 8px;}
-  .feature-grid{gap:10px;margin-top:28px;}
-  .feature{padding:20px 18px;border-radius:16px;gap:13px;}
-  .feature-no{width:34px;height:34px;border-radius:10px;font-size:15px;}
-  .feature h3{font-size:16px;}
-  .feature p{font-size:13.5px;}
-  .preview-head{margin-top:40px;align-items:center;}
-  .preview-head h3{font-size:18px;}
-  .preview-grid{
-    display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;
-    margin:16px -18px 0;padding:4px 18px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
-  }
-  .preview-grid::-webkit-scrollbar{display:none;}
-  .preview-card{flex:0 0 76%;max-width:320px;scroll-snap-align:center;border-radius:16px;}
-  .preview-cap{padding:11px 6px 13px;}
-  .preview-cap strong{font-size:12.5px;}
-  .preview-cta{margin-top:18px;}
-  .price-grid{grid-template-columns:1fr;gap:28px;margin-top:40px;}
-  .plan{padding:26px 22px 22px;border-radius:20px;}
-  .plan-price{font-size:34px;}
-  .plan-list{margin:16px 0 20px;padding-top:16px;}
-  .faq-wrap{margin-top:26px;}
-  .faq-q{padding:17px 16px;font-size:15px;gap:12px;}
-  .faq-a-inner{padding:0 16px 18px;font-size:14px;line-height:1.75;}
-  .final-cta{padding:42px 22px;border-radius:20px;}
-  .final-cta .btn-primary{padding:15px 22px;font-size:15.5px;}
-  .footer{margin-top:64px;padding:30px 0 34px;}
-  .foot-links{gap:8px 18px;}
-  .mobile-cta{display:flex;}
-  body{padding-bottom:calc(72px + env(safe-area-inset-bottom));}
-}
-@media (max-width:380px){
-  .hero h1{font-size:30px;}
-  .brand-name{font-size:17px;}
-  .nav-cta{padding:8px 13px;font-size:12.5px;}
-  .kpi{padding:16px 13px 14px;}
-  .kpi-value{font-size:29px;}
-  .mc-btn{padding:12px 14px;font-size:13.5px;}
-  .mc-price strong{font-size:14px;}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto;}
-  *,*::before,*::after{transition:none !important;animation:none !important;}
+body{padding-bottom:calc(74px + env(safe-area-inset-bottom));}
+
+/* ---------- Tablet / Desktop ---------- */
+@media (min-width:760px){
+  .page{padding:18px 24px 0;}
+  .card{padding:48px 44px 50px;margin-bottom:20px;border-radius:34px;}
+  .dark{padding:52px 44px 44px;}
+  .reels,.peek-card,.pricing{padding-top:50px;padding-bottom:52px;}
+  .hero{padding-top:48px;padding-bottom:50px;}
+  .hero-cover{max-width:560px;margin-left:auto;margin-right:auto;}
+  .hero .btn,.hero .eyebrow,.hero h1,.hero .lede{width:100%;max-width:560px;margin-left:auto;margin-right:auto;}
+  .hero .eyebrow{display:inline-flex;width:auto;align-self:flex-start;margin-left:max(0px,calc((100% - 560px)/2));}
+  .hero .btn{max-width:560px;}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:16px;}
+  .stat{border-top:0;border-left:1px solid rgba(250,248,244,.13);padding:10px 0 10px 22px;}
+  .stat:first-child{border-left:0;padding-left:0;padding-top:10px;}
+  .stat-num{font-size:clamp(48px,6vw,76px);}
+  .stat-label{font-size:16px;}
+  .dark-note{margin-top:18px;}
+  .reel-feature{grid-template-columns:40% 1fr;}
+  .rf-body{padding:24px 24px;}
+  .rf-kicker{font-size:13px;}
+  .rf-sub{font-size:14px;}
+  .rf-cta{font-size:14px;margin-top:12px;}
+  .reel-duo{gap:14px;margin-top:14px;}
+  .reel-notes{font-size:13px;}
+  .peek{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0 0;padding:0;overflow:visible;}
+  .peek-item::after{height:24%;}
+  .peek-hint{display:none;}
+  .bullets{margin-top:28px;gap:14px;}
+  .bullets li{font-size:17px;}
+  .plans{grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px;}
+  .plan{padding:20px 20px 19px;}
+  .faq-q{padding:18px 2px;font-size:17px;}
+  .faq-a-in{font-size:15px;}
+  .mobile-bar{display:none;}
+  body{padding-bottom:0;}
+  .footer{padding:34px 24px 40px;}
+  .final .btn{min-height:62px;font-size:19px;}
+  .topbar-in{height:64px;padding:0 24px;}
+  .brand-mark{width:36px;height:36px;}
+  .brand-name{font-size:20px;}
 }
 </style>
 </head>
-<body id="top">
+<body>
 
-<header class="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="#top" aria-label="율탱 홈으로">
-      <span class="brand-mark"><img src="images/profile.jpg" alt="율탱"></span>
+<!-- Sticky header -->
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top" aria-label="율탱 — 맨 위로">
+      <span class="brand-mark"><img src="images/profile.jpg" width="512" height="512" alt="곰돌이 모자를 쓴 강아지 율무 프로필 사진"></span>
       <span class="brand-name">율탱</span>
-      <span class="brand-sub">숏폼 케이스북</span>
     </a>
-    <nav class="nav-links" aria-label="페이지 이동">
-      <a href="#results">성과</a>
-      <a href="#book">구성</a>
-      <a href="#pricing">가격</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <a class="nav-cta" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽 바로가기</a>
+    <a class="top-cta" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽 보기</a>
   </div>
 </header>
 
-<main>
+<main class="page">
 
-<!-- Hero -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <span class="eyebrow-pill">인스타 @puppy_yulmu 실전 데이터 케이스북</span>
-      <h1>강아지 숏폼 릴스<br><span class="accent">1,392만 뷰</span> 공식을 드립니다</h1>
-      <p class="hero-sub">막연한 이론이 아닙니다. <strong>@puppy_yulmu 계정의 90일 실측 데이터</strong>, <strong>캡컷 AI 템플릿 워크플로우</strong>, <strong>캐릭터 브랜딩 4단계</strong>를 오늘 바로 따라 할 수 있게 정리한 실전 케이스북입니다.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽에서 전자책 보기 →</a>
-        <a class="btn btn-ghost" href="#book">안내 미리보기 ↓</a>
-      </div>
-      <p class="hero-meta">
-        <span>STANDARD 19,000원부터</span>
-        <span>크몽 #933618</span>
-      </p>
-    </div>
-    <div class="hero-visual">
-      <div class="cover-frame">
-        <img src="images/cover.webp" width="1160" height="868" alt="『팔리는 강아지 숏폼의 공식』 전자책 표지 — 90일 1,392만 뷰, 율탱 실제 계정 해부" fetchpriority="high">
-      </div>
-      <p class="cover-note">※ 2026.9.24~12.22(90일) 메타 인사이트 실측 기준</p>
-    </div>
-  </div>
-</section>
+  <!-- Card 1 : Hook hero -->
+  <section class="card hero" id="top" aria-labelledby="hero-title">
+    <span class="eyebrow">인스타 @puppy_yulmu 실제 기록</span>
+    <h1 id="hero-title">90일 만에<br>팔로워 <span class="hl">+7,761명</span></h1>
+    <p class="lede">강아지가 귀엽기만 하면 팔로워가 늘까요? <strong>아닙니다.</strong></p>
+    <figure class="hero-cover" style="margin-bottom:0;">
+      <img src="images/cover.webp" width="1160" height="868" alt="『팔리는 강아지 숏폼의 공식』 전자책 표지" fetchpriority="high">
+    </figure>
+    <a class="btn" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">공식 보러 가기 <span class="arrow">→</span></a>
+  </section>
 
-<!-- 90-day results -->
-<section class="section section-white" id="results" aria-labelledby="results-title">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">90-DAY DATA</span>
-      <h2 id="results-title">90일, 계정에서 실제로 일어난 숫자</h2>
-      <p class="sec-desc">2026년 9월 24일부터 12월 22일까지 90일간 @puppy_yulmu 메타 프로페셔널 대시보드에 기록된 실측값입니다.</p>
-    </div>
-
-    <div class="kpi-grid">
-      <div class="kpi">
-        <div class="kpi-label">총 조회수</div>
-        <div class="kpi-value">1,392만+</div>
-        <div class="kpi-sub">13,926,446회<br>9월 23일 대비 +5,142%</div>
+  <!-- Card 2 : 3 giant proof numbers -->
+  <section class="card dark" id="proof" aria-labelledby="proof-title">
+    <span class="eyebrow" id="proof-title">90일 실제 계정 기록</span>
+    <div class="stats">
+      <div class="stat">
+        <p class="stat-num">1,392<span class="u">만</span></p>
+        <div class="stat-label">90일 총 조회수</div>
       </div>
-      <div class="kpi">
-        <div class="kpi-label">순도달</div>
-        <div class="kpi-value">660만+</div>
-        <div class="kpi-sub">6,606,380명</div>
+      <div class="stat">
+        <p class="stat-num">482<span class="u">만</span></p>
+        <div class="stat-label">딱 1편 최대 조회수</div>
+        <span class="stat-sub">인스타 395만 + 페이스북 87만</span>
       </div>
-      <div class="kpi">
-        <div class="kpi-label">팔로워</div>
-        <div class="kpi-value">12,528명</div>
-        <div class="kpi-sub">+163.5% · 순증 +7,761명</div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">비팔로워+FB 도달</div>
-        <div class="kpi-value">98.4%</div>
-        <div class="kpi-sub">전환율 24.0% · 해외 55.5%</div>
+      <div class="stat">
+        <p class="stat-num">8.7<span class="u">만</span><span class="u-space"> </span><span class="u">번</span></p>
+        <div class="stat-label">그 영상 공유 횟수</div>
+        <span class="stat-sub">좋아요보다 많았어요!</span>
       </div>
     </div>
+    <p class="dark-note">2026.9.24~12.22 실제 계정 기록 · 4,767명 → 12,528명 · 총 조회수 13,926,446회</p>
+  </section>
 
-    <p class="kpi-note">프로필 방문 <b>32,305명 → 순 팔로워 +7,761명(전환율 24.0%)</b> · 팔로워 조회 217,333회(1.56%) · 해외 55.5%(스페인어 18.8% + 포르투갈어 10.2%) · 2026.9.24~12.22 메타 프로페셔널 대시보드 실측</p>
-  </div>
-</section>
+  <!-- Card 3 : Real viral reels TOP 3 -->
+  <section class="card reels" id="reels" aria-labelledby="reels-title">
+    <span class="eyebrow">터진 릴스 TOP 3</span>
+    <h2 class="h2" id="reels-title">이 3편으로만<br><em>855만 뷰</em>가 터졌습니다</h2>
 
-<!-- TOP 3 & reel gallery -->
-<section class="section" id="reels" aria-labelledby="reels-title">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">TOP 3 X-RAY · REEL GALLERY</span>
-      <h2 id="reels-title">터진 릴스 8편, 숫자로 해부합니다</h2>
-      <p class="sec-desc">1위부터 8위까지 실제 공개된 릴스입니다. 썸네일을 누르면 인스타그램에서 바로 열립니다.</p>
-    </div>
-
-    <div class="top3-band">
-      <div class="band-main">
-        <span class="band-label">TOP 3 합산 조회수</span>
-        <strong class="band-num">8,556,311<span>뷰</span></strong>
+    <a class="reel-feature" href="https://www.instagram.com/reel/DfZSbfTTTZq/" target="_blank" rel="noopener" aria-label="1위 릴스 보기 — 482만 뷰">
+      <div class="rf-thumb">
+        <img src="images/reel-1.webp" width="440" height="604" alt="1위 릴스 썸네일 — 파란 컵을 문 강아지">
+        <span class="rank">1위</span>
+        <span class="play" aria-hidden="true"></span>
       </div>
-      <div class="band-stats">
-        <div><b>61.4%</b><span>90일 전체 조회 비중</span></div>
-        <div><b>66.4%</b><span>신규 팔로워 순증 비중</span></div>
+      <div class="rf-body">
+        <span class="rf-kicker">딱 1편 최대 조회수</span>
+        <strong class="rf-views">482만 뷰</strong>
+        <span class="rf-sub">인스타 395만 + 페북 87만</span>
+        <span class="rf-cta">영상 보기 ↗</span>
       </div>
-    </div>
+    </a>
 
-    <div class="top3-grid">
-      <article class="t3">
-        <div class="t3-top">
-          <span class="rank">1위</span>
-          <span class="t3-total">4,829,893뷰</span>
-        </div>
-        <div class="t3-big">395만+<small>IG</small></div>
-        <p class="t3-sub">Facebook 87만 합산 · IG 82.0% + FB 18.0%</p>
-        <ul class="t3-facts">
-          <li>공유 <b>87,376</b> &gt; 좋아요 86,825 — 공유로 퍼진 릴스</li>
-          <li>프로필 방문 → 팔로우 <b>45.5%</b></li>
-          <li>평균 시청 7초/11초(63.6%) · 저장 9,528</li>
-        </ul>
-        <a class="t3-link" href="https://www.instagram.com/reel/DfZSbfTTTZq/" target="_blank" rel="noopener">1위 릴스 보기 ↗</a>
-      </article>
-
-      <article class="t3">
-        <div class="t3-top">
-          <span class="rank">2위</span>
-          <span class="t3-total">2,080,276뷰</span>
-        </div>
-        <div class="t3-big">208만</div>
-        <p class="t3-sub">'어쩐지 ~했어' 깨달음 구조</p>
-        <ul class="t3-facts">
-          <li>완주율 <b>80.0%</b> — 평균 시청 8초/10초</li>
-          <li>건너뛰기 42.3% · 25~34세 42.0%</li>
-          <li>프로필 방문 13,281명 → 전환 8.6%</li>
-        </ul>
-        <a class="t3-link" href="https://www.instagram.com/reel/Dd8ykWBTDK4/" target="_blank" rel="noopener">2위 릴스 보기 ↗</a>
-      </article>
-
-      <article class="t3">
-        <div class="t3-top">
-          <span class="rank">3위</span>
-          <span class="t3-total">1,646,142뷰</span>
-        </div>
-        <div class="t3-big">164.6만</div>
-        <p class="t3-sub">후킹과 공유 — '보내고 싶게'</p>
-        <ul class="t3-facts">
-          <li>공유율 <b>6.1%</b> (공유 77,484)</li>
-          <li>프로필 전환율 <b>40.2%</b> (2,756명 → +1,108명)</li>
-          <li>건너뛰기 32.7% — TOP 3 중 최고</li>
-        </ul>
-        <a class="t3-link" href="https://www.instagram.com/reel/DfRBy64PeCH/" target="_blank" rel="noopener">3위 릴스 보기 ↗</a>
-      </article>
-    </div>
-
-    <div class="reel-grid">
-      <a class="reel" href="https://www.instagram.com/reel/DfZSbfTTTZq/" target="_blank" rel="noopener" aria-label="1위 릴스 보기 — 482.9만 뷰">
-        <div class="reel-thumb">
-          <img src="images/reel-1.webp" width="440" height="604" alt="1위 릴스 썸네일 — 파란 공을 문 강아지" loading="lazy" decoding="async">
-          <span class="rank">1위</span>
-        </div>
-        <div class="reel-body">
-          <span class="reel-views">482.9만<small>IG 395만+ · FB 87만</small></span>
-          <span class="reel-arrow" aria-hidden="true">↗</span>
-        </div>
+    <div class="reel-duo">
+      <a class="reel-card" href="https://www.instagram.com/reel/Dd8ykWBTDK4/" target="_blank" rel="noopener" aria-label="2위 릴스 보기 — 208만 뷰">
+        <img src="images/reel-2.webp" width="440" height="608" alt="2위 릴스 썸네일 — 지하철 승강장 장면" loading="lazy" decoding="async">
+        <span class="rank rank-mute">2위</span>
+        <span class="play" aria-hidden="true"></span>
+        <span class="grad" aria-hidden="true"></span>
+        <span class="views">208만 뷰</span>
       </a>
-      <a class="reel" href="https://www.instagram.com/reel/Dd8ykWBTDK4/" target="_blank" rel="noopener" aria-label="2위 릴스 보기 — 208만 뷰">
-        <div class="reel-thumb">
-          <img src="images/reel-2.webp" width="440" height="608" alt="2위 릴스 썸네일 — 지하철 승강장 장면" loading="lazy" decoding="async">
-          <span class="rank">2위</span>
-        </div>
-        <div class="reel-body">
-          <span class="reel-views">208만<small>완주율 80.0%</small></span>
-          <span class="reel-arrow" aria-hidden="true">↗</span>
-        </div>
-      </a>
-      <a class="reel" href="https://www.instagram.com/reel/DfRBy64PeCH/" target="_blank" rel="noopener" aria-label="3위 릴스 보기 — 164.6만 뷰">
-        <div class="reel-thumb">
-          <img src="images/reel-3.webp" width="440" height="612" alt="3위 릴스 썸네일 — 귤을 까는 두 손" loading="lazy" decoding="async">
-          <span class="rank">3위</span>
-        </div>
-        <div class="reel-body">
-          <span class="reel-views">164.6만<small>공유율 6.1% · 전환 40.2%</small></span>
-          <span class="reel-arrow" aria-hidden="true">↗</span>
-        </div>
-      </a>
-      <a class="reel" href="https://www.instagram.com/reel/Df-zTxhTuvb/" target="_blank" rel="noopener" aria-label="4위 릴스 보기 — 118.2만 뷰">
-        <div class="reel-thumb">
-          <img src="images/reel-4.webp" width="440" height="596" alt="4위 릴스 썸네일 — 불꽃 사이에 앉은 강아지" loading="lazy" decoding="async">
-          <span class="rank rank-mute">4위</span>
-        </div>
-        <div class="reel-body">
-          <span class="reel-views">118.2만<small>공유율 1.04% 이하</small></span>
-          <span class="reel-arrow" aria-hidden="true">↗</span>
-        </div>
-      </a>
-      <a class="reel" href="https://www.instagram.com/reel/DfnurtyT6qJ/" target="_blank" rel="noopener" aria-label="5위 릴스 보기 — 67.6만 뷰">
-        <div class="reel-thumb">
-          <img src="images/reel-5.webp" width="440" height="612" alt="5위 릴스 썸네일 — 길가에 앉은 강아지와 손" loading="lazy" decoding="async">
-          <span class="rank rank-mute">5위</span>
-        </div>
-        <div class="reel-body">
-          <span class="reel-views">67.6만<small>공유율 1.04% 이하</small></span>
-          <span class="reel-arrow" aria-hidden="true">↗</span>
-        </div>
-      </a>
-      <a class="reel" href="https://www.instagram.com/reel/DgJn2yBzd7n/" target="_blank" rel="noopener" aria-label="6위 릴스 보기 — 34.3만 뷰">
-        <div class="reel-thumb">
-          <img src="images/reel-6.webp" width="440" height="604" alt="6위 릴스 썸네일 — 풀밭에 선 강아지" loading="lazy" decoding="async">
-          <span class="rank rank-mute">6위</span>
-        </div>
-        <div class="reel-body">
-          <span class="reel-views">34.3만<small>공유율 1.04% 이하</small></span>
-          <span class="reel-arrow" aria-hidden="true">↗</span>
-        </div>
-      </a>
-      <a class="reel" href="https://www.instagram.com/reel/Df1mpRETYh2/" target="_blank" rel="noopener" aria-label="7위 릴스 보기 — 33.7만 뷰">
-        <div class="reel-thumb">
-          <img src="images/reel-7.webp" width="440" height="604" alt="7위 릴스 썸네일 — 파란 공을 문 강아지" loading="lazy" decoding="async">
-          <span class="rank rank-mute">7위</span>
-        </div>
-        <div class="reel-body">
-          <span class="reel-views">33.7만<small>공유율 1.04% 이하</small></span>
-          <span class="reel-arrow" aria-hidden="true">↗</span>
-        </div>
-      </a>
-      <a class="reel" href="https://www.instagram.com/reel/Df1wvXmT4wU/" target="_blank" rel="noopener" aria-label="8위 릴스 보기 — 23.8만 뷰">
-        <div class="reel-thumb">
-          <img src="images/reel-8.webp" width="440" height="612" alt="8위 릴스 썸네일 — 세발자전거를 탄 강아지" loading="lazy" decoding="async">
-          <span class="rank rank-mute">8위</span>
-        </div>
-        <div class="reel-body">
-          <span class="reel-views">23.8만<small>공유율 1.04% 이하</small></span>
-          <span class="reel-arrow" aria-hidden="true">↗</span>
-        </div>
+      <a class="reel-card" href="https://www.instagram.com/reel/DfRBy64PeCH/" target="_blank" rel="noopener" aria-label="3위 릴스 보기 — 164만 뷰">
+        <img src="images/reel-3.webp" width="440" height="612" alt="3위 릴스 썸네일 — 귤을 까는 두 손" loading="lazy" decoding="async">
+        <span class="rank rank-mute">3위</span>
+        <span class="play" aria-hidden="true"></span>
+        <span class="grad" aria-hidden="true"></span>
+        <span class="views">164만 뷰</span>
       </a>
     </div>
 
-    <p class="reel-note">※ 1~3위는 릴스별 인사이트 상세 실측, 4~8위는 콘텐츠 탭 표시값(반올림) 기준입니다. 2026-12-23 캡처 · @puppy_yulmu</p>
-  </div>
-</section>
+    <p class="reel-notes">
+      <span>썸네일을 누르면 실제 인스타그램 릴스가 바로 열려요.</span>
+      <span>나머지 4~8위 영상 링크도 책 안에 전부 들어 있어요.</span>
+    </p>
+  </section>
 
-<!-- Inside the book + preview -->
-<section class="section section-white" id="book" aria-labelledby="book-title">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">INSIDE THE BOOK</span>
-      <h2 id="book-title">『팔리는 강아지 숏폼의 공식』 안에 담긴 것</h2>
-      <p class="sec-desc">총 19쪽 풀버전(DELUXE) 기준. 읽고 끝나는 이론서가 아니라, 페이지의 카드를 누르면 실제 릴스가 열리는 제작 케이스북입니다.</p>
-    </div>
+  <!-- Card 4 : What you get -->
+  <section class="card peek-card" id="inside" aria-labelledby="inside-title">
+    <span class="eyebrow">책 안 미리보기</span>
+    <h2 class="h2" id="inside-title">어렵지 않게<br><em>그대로 따라 하게</em> 담았습니다</h2>
 
-    <div class="feature-grid">
-      <article class="feature">
-        <div class="feature-no" aria-hidden="true">01</div>
-        <div>
-          <h3>결과 데이터 해부</h3>
-          <p>90일 메타 대시보드 실측 숫자 4개와 <b>1위 482.9만 뷰 2면 X-Ray</b>. 2위·3위 비교로 뽑은 목표치 5개 숫자, TOP 4~8 접촉판까지 숫자로 먼저 증명합니다.</p>
-        </div>
-      </article>
-      <article class="feature">
-        <div class="feature-no" aria-hidden="true">02</div>
-        <div>
-          <h3>캡컷 AI 템플릿 실전 루틴 &amp; 베이스 사진 1장 전략</h3>
-          <p>검색 대신 피드를 스크롤해 신상 AI 템플릿을 선점하는 법. <b>베이스 사진 1장</b>으로 톤·구도·프롬프트를 바꾸지 않고 영상을 바꾸는 워크플로우와 80분 5단계 타임라인을 담았습니다.</p>
-        </div>
-      </article>
-      <article class="feature">
-        <div class="feature-no" aria-hidden="true">03</div>
-        <div>
-          <h3>캐릭터 일관성 4단계 로드맵 &amp; AI 라벨·워터마크 원칙</h3>
-          <p>베이스 캐릭터 잠금(시그니처 앵커 8), 리터치·콘셉트 변환 3단계 로드맵, 프롬프트 4요소 복붙 5선, <b>워터마크 &amp; AI 라벨 60초 점검</b>까지.</p>
-        </div>
-      </article>
-      <article class="feature">
-        <div class="feature-no" aria-hidden="true">04</div>
-        <div>
-          <h3>릴스 24개 링크 &amp; 따라하기 체크리스트</h3>
-          <p>책 속 카드 <b>24곳</b>에서 실제 인스타그램 릴스와 프로필로 바로 연결됩니다. 1페이지 인쇄용 액션 체크리스트와 율탱이 실패 오답노트 6도 함께.</p>
-        </div>
-      </article>
-    </div>
-
-    <div class="preview-head">
-      <h3>실제 페이지 미리보기</h3>
-      <span class="preview-hint">일부만 발췌했습니다</span>
-    </div>
-    <div class="preview-grid">
-      <figure class="preview-card" style="margin:0;">
-        <div class="preview-img">
-          <img src="images/preview-1.webp" width="760" height="950" alt="전자책 내부 미리보기 — 1위 482.9만 뷰 X-Ray 페이지" loading="lazy" decoding="async">
-        </div>
-        <figcaption class="preview-cap"><strong>1위 482.9만 X-Ray</strong><span>p.04</span></figcaption>
+    <div class="peek" role="group" aria-label="전자책 내부 미리보기 3장">
+      <figure class="peek-item" style="margin:0;">
+        <img src="images/preview-1.webp" width="760" height="950" alt="전자책 내부 미리보기 — 1위 482만 뷰 영상을 해부한 페이지" loading="lazy" decoding="async">
       </figure>
-      <figure class="preview-card" style="margin:0;">
-        <div class="preview-img">
-          <img src="images/preview-2.webp" width="760" height="950" alt="전자책 내부 미리보기 — 베이스 캐릭터 잠금 페이지" loading="lazy" decoding="async">
-        </div>
-        <figcaption class="preview-cap"><strong>베이스 캐릭터 잠금</strong><span>p.10</span></figcaption>
+      <figure class="peek-item" style="margin:0;">
+        <img src="images/preview-2.webp" width="760" height="950" alt="전자책 내부 미리보기 — 강아지 캐릭터를 잠그는 방법을 담은 페이지" loading="lazy" decoding="async">
       </figure>
-      <figure class="preview-card" style="margin:0;">
-        <div class="preview-img">
-          <img src="images/preview-3.webp" width="760" height="950" alt="전자책 내부 미리보기 — 캡컷 AI 템플릿 플레이북 페이지" loading="lazy" decoding="async">
-        </div>
-        <figcaption class="preview-cap"><strong>캡컷 AI 템플릿 플레이북</strong><span>p.14</span></figcaption>
+      <figure class="peek-item" style="margin:0;">
+        <img src="images/preview-3.webp" width="760" height="950" alt="전자책 내부 미리보기 — 캡컷 AI 템플릿으로 만드는 순서를 담은 페이지" loading="lazy" decoding="async">
       </figure>
     </div>
-    <div class="preview-cta">
-      <a class="link-btn" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽에서 전체 미리보기 보기 <span>→</span></a>
-    </div>
-  </div>
-</section>
+    <p class="peek-hint">옆으로 넘기면 책 속 페이지를 더 볼 수 있어요 →</p>
 
-<!-- Pricing -->
-<section class="section" id="pricing" aria-labelledby="pricing-title">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">PRICING</span>
-      <h2 id="pricing-title">필요한 만큼만, 세 가지 옵션</h2>
-      <p class="sec-desc">STANDARD·DELUXE·PREMIUM 모두 같은 크몽 상품(#933618)에서 선택할 수 있고, 결제 후 PDF가 즉시 발송됩니다.</p>
-    </div>
+    <ul class="bullets">
+      <li>잘 터진 영상 8편을 <b>왜 터졌는지</b> 쉽게 풀었어요</li>
+      <li><b>캡컷 AI</b>로 빠르게 만드는 순서를 그대로 적었어요</li>
+      <li><b>강아지 캐릭터</b>를 예쁘게 유지하는 법까지 담았어요</li>
+    </ul>
+  </section>
 
-    <div class="price-grid">
-      <article class="plan">
-        <span class="plan-name">STANDARD</span>
+  <!-- Card 5 : Pricing + FAQ + final hook CTA -->
+  <section class="card pricing" id="pricing" aria-labelledby="pricing-title">
+    <span class="eyebrow">가격과 구성</span>
+    <h2 class="h2" id="pricing-title">실패 시간 아끼고<br><em>바로 시작해 보세요</em></h2>
+
+    <div class="plans">
+      <a class="plan" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">
+        <div class="plan-head">
+          <span class="plan-name">STANDARD</span>
+          <span class="plan-go">크몽에서 보기 →</span>
+        </div>
         <div class="plan-price">19,000<small>원</small></div>
-        <div class="plan-tag">입문 핵심본 PDF · 11쪽</div>
-        <p class="plan-desc">가성비 시작용 핵심 루틴 &amp; 데이터 요약</p>
-        <ul class="plan-list">
-          <li>90일 실측 숫자 4개 요약</li>
-          <li>1위 482.9만 뷰 X-Ray 2면</li>
-          <li>TOP 4~8 접촉판 + 공유의 공식</li>
-          <li>워터마크 &amp; AI 라벨 60초 점검</li>
-          <li>1페이지 인쇄용 액션 체크리스트</li>
-        </ul>
-        <a class="plan-cta" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽에서 보기 →</a>
-      </article>
+        <p class="plan-desc">핵심 요약본 · 11쪽 PDF</p>
+      </a>
 
-      <article class="plan featured">
-        <span class="plan-badge">가장 많이 찾는 구성 · 추천</span>
-        <span class="plan-name">DELUXE</span>
+      <a class="plan featured" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">
+        <span class="plan-badge">가장 많이 선택</span>
+        <div class="plan-head">
+          <span class="plan-name">DELUXE</span>
+          <span class="plan-go">크몽에서 보기 →</span>
+        </div>
         <div class="plan-price">29,000<small>원</small></div>
-        <div class="plan-tag">통합 실전 케이스북 PDF · 19쪽</div>
-        <p class="plan-desc">TOP 8 해부, 24개 클릭 링크, 4단계 로드맵 전부 포함</p>
-        <ul class="plan-list">
-          <li>STANDARD의 모든 내용 포함</li>
-          <li>베이스 캐릭터 잠금 · 시그니처 앵커 8</li>
-          <li>캐릭터 브랜딩 4단계 로드맵 · 시즌 변주 4컷</li>
-          <li>프롬프트 4요소 복붙 5선</li>
-          <li>캡컷 플레이북 — 신상 템플릿 선점 · 80분 5단계</li>
-          <li>해외 55.5% · 업로드 타이밍 · 실패 오답노트 6</li>
-        </ul>
-        <a class="plan-cta" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽에서 보기 →</a>
-      </article>
+        <p class="plan-desc">풀버전 · 19쪽 PDF (추천)</p>
+      </a>
 
-      <article class="plan">
-        <span class="plan-name">PREMIUM</span>
+      <a class="plan" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">
+        <div class="plan-head">
+          <span class="plan-name">PREMIUM</span>
+          <span class="plan-go">크몽에서 보기 →</span>
+        </div>
         <div class="plan-price">49,000<small>원</small></div>
-        <div class="plan-tag">19쪽 풀버전 PDF + 1:1 서면 피드백 1회</div>
-        <p class="plan-desc">내 계정과 릴스를 책의 기준으로 직접 진단</p>
-        <ul class="plan-list">
-          <li>DELUXE 풀버전 19쪽 PDF 전부</li>
-          <li>인스타 계정 1개 · 릴스 최대 2편 서면 피드백 1회</li>
-          <li>첫 컷·첫 문장·캡션·구성·업로드 시간 개선 제안</li>
-          <li>영업일 2~3일 내 회신 · 크몽 거래방 메시지로만 진행</li>
-        </ul>
-        <a class="plan-cta" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽에서 보기 →</a>
-      </article>
+        <p class="plan-desc">19쪽 PDF + 1:1 서면 피드백 1회</p>
+      </a>
     </div>
 
-    <p class="price-note">모든 결제·문의는 크몽 서비스 #933618에서만 진행합니다.<br>크몽 운영정책상 외부 연락처(카카오톡·전화·개인 메일)로는 안내하지 않습니다.</p>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="section" id="faq" style="padding-top:0;" aria-labelledby="faq-title">
-  <div class="wrap">
-    <div class="sec-head" style="margin:0 auto;text-align:center;">
-      <span class="eyebrow">FAQ</span>
-      <h2 id="faq-title">자주 묻는 질문</h2>
-    </div>
-
-    <div class="faq-wrap">
+    <div class="faq">
       <div class="faq-item open">
         <button class="faq-q" type="button" aria-expanded="true">
-          <span><span class="q">Q.</span>어떤 툴을 쓰나요? 유료 구독이 꼭 필요한가요?</span>
+          <span><span class="q">Q</span>유료 툴 필요한가요?</span>
           <span class="faq-ic" aria-hidden="true">+</span>
         </button>
         <div class="faq-a">
-          <div class="faq-a-inner">율탱이는 주로 <b>캡컷의 AI 템플릿</b>을 쓰고, 상황에 따라 전문 영상 제작 툴도 일부 활용했습니다. DELUXE에는 캡컷 피드를 스크롤해 신상 템플릿을 선점하는 실제 사용법(무료 체험 배지, 크레딧 기준, 80분 5단계)이 담겨 있습니다. <b>유료 구독 없이도 무료 체험 템플릿으로 시작할 수 있습니다.</b> (툴 가격·프로모션은 시점에 따라 달라질 수 있습니다.)</div>
+          <div class="faq-a-in">아니요. <b>캡컷의 무료 체험 템플릿</b>으로도 시작할 수 있어요. 어떤 템플릿을 고르고 어떤 순서로 만드는지 책에 그대로 적었어요. (툴 가격과 프로모션은 시점에 따라 달라질 수 있어요.)</div>
         </div>
       </div>
-
       <div class="faq-item">
         <button class="faq-q" type="button" aria-expanded="false">
-          <span><span class="q">Q.</span>인스타그램을 이제 막 시작했는데, 따라 할 수 있나요?</span>
+          <span><span class="q">Q</span>초보도 따라 할 수 있나요?</span>
           <span class="faq-ic" aria-hidden="true">+</span>
         </button>
         <div class="faq-a">
-          <div class="faq-a-inner">네. STANDARD 11쪽은 <b>15분이면 1회독</b>이 되도록 '숫자 → 터진 릴스 → 공식 → 업로드 점검 → 체크리스트' 순서로 짧게 구성했습니다. 다만 계정을 만드는 과정이나 인스타그램 사용법 자체를 가르치는 책은 아닙니다. 강아지가 율무가 아니거나 다른 반려동물이어도 원칙은 그대로 옮겨 적용할 수 있습니다.</div>
+          <div class="faq-a-in">네. 11쪽 요약본은 <b>15분이면 한 번 읽을 수 있게</b> 짧게 담았어요. 인스타 계정을 만드는 법을 알려 주는 책은 아니에요.</div>
         </div>
       </div>
-
       <div class="faq-item">
         <button class="faq-q" type="button" aria-expanded="false">
-          <span><span class="q">Q.</span>AI 라벨·워터마크는 어떻게 하나요?</span>
+          <span><span class="q">Q</span>결제는 어디서 하나요?</span>
           <span class="faq-ic" aria-hidden="true">+</span>
         </button>
         <div class="faq-a">
-          <div class="faq-a-inner">책에는 업로드 전 <b>60초 점검 7가지</b>가 담겨 있습니다. 핵심은 <b>AI 사용 표시(라벨)는 켜고, 화면에 보여지는 워터마크는 가급적 제거</b>하는 것입니다. 단, AI 사용 표시·워터마크 관련 안내는 각 플랫폼 정책과 제작자 판단에 따라 달라질 수 있습니다.</div>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">
-          <span><span class="q">Q.</span>구매 후 어떻게 받나요? 환불은 되나요?</span>
-          <span class="faq-ic" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-a">
-          <div class="faq-a-inner">디지털 콘텐츠(PDF)라 <b>결제 후 크몽에서 즉시 자동 발송</b>됩니다. STANDARD는 11쪽, DELUXE·PREMIUM은 19쪽 A4 PDF로 받습니다. 파일을 열람·다운로드한 이후에는 청약철회 및 환불이 제한될 수 있습니다(크몽 운영정책 및 관계 법령 기준). 표시·광고한 내용과 상품이 다른 경우에는 크몽 환불 정책에 따라 처리해 드립니다.</div>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">
-          <span><span class="q">Q.</span>PREMIUM 1:1 서면 피드백은 어떻게 진행되나요?</span>
-          <span class="faq-ic" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-a">
-          <div class="faq-a-inner"><b>크몽 거래방 메시지로만</b> 진행합니다. 결제 후 인스타그램 계정 링크와 피드백을 원하는 릴스(최대 2편), 지금 고민을 보내 주시면 영업일 2~3일 내 서면 회신 1회로 정리해 드립니다. 첫 컷·첫 문장·캡션·구성·업로드 시간 등 개선 제안이며, 조회수·팔로워·수익을 보장하지 않습니다. 계정 비밀번호는 요청하지 않으며, 외부 연락처는 주고받지 않습니다.</div>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">
-          <span><span class="q">Q.</span>조회수·팔로워·수익을 보장하나요?</span>
-          <span class="faq-ic" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-a">
-          <div class="faq-a-inner">아니요. 이 자료는 <b>정보 제공용 케이스북</b>이며 조회수·팔로워·수익을 보장하지 않습니다. 수치는 2026-12-23 캡처 기준 @puppy_yulmu 계정의 실측값으로, 개인의 계정·콘텐츠·시장 상황에 따라 결과는 달라집니다. 4~8위는 콘텐츠 탭 표시값(반올림), 일부 비율은 [계산] 근사치입니다. 저작권은 제작자(율탱/김영철)에게 있으며 재판매·배포·공유는 금지됩니다.</div>
+          <div class="faq-a-in">모든 결제는 <b>크몽 상품 #933618</b>에서만 진행해요. 결제하면 PDF가 바로 발송돼요. PDF는 파일을 받은 뒤에는 환불이 제한될 수 있어요.</div>
         </div>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- Final CTA -->
-<section class="wrap" aria-label="마지막 안내">
-  <div class="final-cta">
-    <span class="eyebrow">KMONG #933618</span>
-    <h2>오늘 한 편을 만들 공식,<br>지금 확인하세요</h2>
-    <p>STANDARD 19,000원부터 · DELUXE 29,000원 · PREMIUM 49,000원</p>
-    <a class="btn btn-primary" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽에서 전자책 보기 →</a>
-  </div>
-</section>
+    <div class="final">
+      <a class="btn" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽에서 공식 보기 <span class="arrow">→</span></a>
+      <p class="fineprint">STANDARD 19,000원 · DELUXE 29,000원 · PREMIUM 49,000원<br>결제 후 PDF 즉시 발송 · 모든 문의는 크몽에서만</p>
+    </div>
+  </section>
 
 </main>
 
 <footer class="footer">
-  <div class="wrap">
-    <div class="foot-top">
-      <div>
-        <a class="foot-brand" href="#top" aria-label="맨 위로">
-          <span class="brand-mark"><img src="images/profile.jpg" alt="율탱"></span>
-          <span class="brand-name">율탱</span>
-        </a>
-        <p class="foot-tag">반려견 율무와 함께 만드는 강아지 숏폼 · 인스타 <a href="https://www.instagram.com/puppy_yulmu/" target="_blank" rel="noopener" style="font-weight:700;color:var(--cocoa);text-decoration:underline;">@puppy_yulmu</a></p>
-      </div>
-      <div class="foot-links">
-        <a href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽 상품 보기 ↗</a>
-        <a href="https://www.instagram.com/puppy_yulmu/" target="_blank" rel="noopener">인스타그램 @puppy_yulmu ↗</a>
-        <a href="#top">맨 위로 ↑</a>
-      </div>
-    </div>
-    <p class="foot-legal">본 페이지는 크몽 서비스 #933618의 안내 페이지입니다. 모든 구매·결제·문의는 크몽에서만 진행됩니다.<br>이 자료는 정보 제공용 케이스북이며 조회수·팔로워·수익을 보장하지 않습니다. © 2026 율탱(김영철).</p>
+  <a class="foot-brand" href="#top" aria-label="맨 위로">
+    <span class="brand-mark"><img src="images/profile.jpg" width="512" height="512" alt="율탱"></span>
+    <span class="brand-name">율탱</span>
+  </a>
+  <p class="foot-tag">반려견 율무와 함께 만드는 강아지 숏폼 · 인스타 <a href="https://www.instagram.com/puppy_yulmu/" target="_blank" rel="noopener">@puppy_yulmu</a></p>
+  <div class="foot-links">
+    <a href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽 상품 보기 ↗</a>
+    <a href="https://www.instagram.com/puppy_yulmu/" target="_blank" rel="noopener">인스타그램 @puppy_yulmu ↗</a>
+    <a href="#top">맨 위로 ↑</a>
   </div>
+  <p class="foot-legal">본 페이지는 크몽 서비스 #933618의 안내 페이지입니다. 모든 구매·결제·문의는 크몽에서만 진행됩니다.<br>이 자료는 정보 제공용 케이스북이며 조회수·팔로워·수익을 보장하지 않습니다. © 2026 율탱(김영철)</p>
 </footer>
 
-<!-- Sticky mobile CTA -->
-<div class="mobile-cta" role="complementary" aria-label="크몽 구매 바로가기">
-  <div class="mc-price">
-    <strong>최저 19,000원</strong>
-    <span>STANDARD · 11쪽 PDF</span>
+<!-- Mobile sticky bottom bar -->
+<div class="mobile-bar" role="complementary" aria-label="크몽 보기 바로가기">
+  <div class="mb-text">
+    <strong>19,000원부터</strong>
+    <span>PDF 즉시 발송 · 크몽 #933618</span>
   </div>
-  <a class="mc-btn" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽에서 보기 →</a>
+  <a class="mb-btn" href="https://kmong.com/gig/933618" target="_blank" rel="noopener">크몽 보기 →</a>
 </div>
 
 <script>
 (function () {
   var items = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
-
-  function openItem(item) {
-    var btn = item.querySelector('.faq-q');
-    var panel = item.querySelector('.faq-a');
-    btn.setAttribute('aria-expanded', 'true');
-    item.classList.add('open');
-    panel.style.maxHeight = panel.scrollHeight + 'px';
-  }
-
-  function closeItem(item) {
-    var btn = item.querySelector('.faq-q');
-    var panel = item.querySelector('.faq-a');
-    btn.setAttribute('aria-expanded', 'false');
-    item.classList.remove('open');
-    panel.style.maxHeight = '0px';
-  }
-
   items.forEach(function (item) {
     var btn = item.querySelector('.faq-q');
     btn.addEventListener('click', function () {
-      var isOpen = btn.getAttribute('aria-expanded') === 'true';
-      if (isOpen) {
-        closeItem(item);
-      } else {
-        items.forEach(function (other) {
-          if (other !== item) closeItem(other);
-        });
-        openItem(item);
-      }
-    });
-  });
-
-  // Open the first item by default after layout is ready
-  if (items.length) {
-    requestAnimationFrame(function () {
-      openItem(items[0]);
-    });
-  }
-
-  window.addEventListener('resize', function () {
-    items.forEach(function (item) {
-      if (item.classList.contains('open')) {
-        var panel = item.querySelector('.faq-a');
-        panel.style.maxHeight = panel.scrollHeight + 'px';
+      var isOpen = item.classList.contains('open');
+      items.forEach(function (other) {
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
       }
     });
   });
