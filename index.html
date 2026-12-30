@@ -70,9 +70,10 @@ button{font-family:inherit;}
 .nav-inner{height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px;}
 .brand{display:flex;align-items:center;gap:10px;min-width:0;}
 .brand-mark{
-  width:28px;height:28px;border-radius:8px;background:var(--coral);color:#fff;
-  display:grid;place-items:center;font-size:14px;font-weight:800;flex:none;line-height:1;
+  width:32px;height:32px;border-radius:50%;overflow:hidden;background:#f9dcc7;
+  border:1.5px solid var(--sand-dark);display:block;flex:none;
 }
+.brand-mark img{width:100%;height:100%;object-fit:cover;display:block;}
 .brand-name{font-size:18px;font-weight:800;letter-spacing:-0.03em;line-height:1;}
 .brand-sub{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:-0.01em;margin-left:2px;display:inline-flex;align-items:center;gap:7px;}
 .brand-sub::before{content:"·";color:var(--sand-dark);font-weight:800;line-height:1;}
@@ -497,7 +498,7 @@ button{font-family:inherit;}
 <header class="nav">
   <div class="wrap nav-inner">
     <a class="brand" href="#top" aria-label="율탱 홈으로">
-      <span class="brand-mark" aria-hidden="true">율</span>
+      <span class="brand-mark"><img src="images/profile.jpg" alt="율탱"></span>
       <span class="brand-name">율탱</span>
       <span class="brand-sub">숏폼 케이스북</span>
     </a>
@@ -948,7 +949,7 @@ button{font-family:inherit;}
     <div class="foot-top">
       <div>
         <a class="foot-brand" href="#top" aria-label="맨 위로">
-          <span class="brand-mark" aria-hidden="true">율</span>
+          <span class="brand-mark"><img src="images/profile.jpg" alt="율탱"></span>
           <span class="brand-name">율탱</span>
         </a>
         <p class="foot-tag">반려견 율무와 함께 만드는 강아지 숏폼 · 인스타 <a href="https://www.instagram.com/puppy_yulmu/" target="_blank" rel="noopener" style="font-weight:700;color:var(--cocoa);text-decoration:underline;">@puppy_yulmu</a></p>
